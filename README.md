@@ -1,2 +1,0 @@
-# CouponCode-Scanner
-starback
