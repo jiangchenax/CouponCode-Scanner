@@ -335,11 +335,3 @@ winrt-Windows.Media.Ocr
 * 图片越清晰，二维码和标题金额识别效果越好。
 * 如果只关心二维码内容，建议使用“只识别二维码”模式。
 * 如果导出 CSV，建议使用 Excel 或 WPS 打开时选择 UTF-8 编码，避免中文乱码。
-
-````
-
-`requirements.txt` 里不要再保留 `customtkinter`，否则别人安装时会以为还需要美化 UI 依赖。保留这个即可：
-
-```txt
-tkinterdnd2>=0.4.3
-````
